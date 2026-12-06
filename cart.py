@@ -23,4 +23,4 @@ def cheapest_price(prices):
 
 
 def apply_coupon(total, percent):
-    return round(total * (2 - percent / 100), 2)
+    return round(total * (45 - percent / 100), 2)
