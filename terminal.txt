@@ -1,0 +1,1010 @@
+$ git branch -a
+* main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git push remotes/origin/feature/loyalty
+fatal: 'remotes/origin/feature/loyalty' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git push feature/loyalty
+fatal: 'feature/loyalty' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git s
+scalar            shortlog          show-branch       stage             status            survey
+send-email        show              sparse-checkout   stash             submodule         switch
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch feature/loyalty
+branch 'feature/loyalty' set up to track 'origin/feature/loyalty'.
+Switched to a new branch 'feature/loyalty'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git switch origin/feature/loyalty
+fatal: a branch is expected, got remote branch 'origin/feature/loyalty'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git
+git.exe                             git-gui.exe                         git-lfs.exe
+git-askpass.exe                     GitHub.dll                          git-receive-pack.exe
+git-askyesno.exe                    gitk                                git-update-git-for-windows
+git-credential-helper-selector.exe  gitk.exe                            git-upload-archive.exe
+git-credential-manager.exe          GitLab.dll                          git-upload-pack.exe
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git push 
+Everything up-to-date
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch origin/feature/loyalty
+fatal: a branch is expected, got remote branch 'origin/feature/loyalty'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch origin/feature/loyalty
+fatal: a branch is expected, got remote branch 'origin/feature/loyalty'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch --detach origin/feature/loyalty
+HEAD is now at 4b22fdc Update DISCOUNT_RATE and add loyalty.py
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop ((4b22fdc...))
+$ git switch origin/feature/loyalty
+fatal: a branch is expected, got remote branch 'origin/feature/loyalty'
+hint: If you want to detach HEAD at the commit, try again with the --detach option.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop ((4b22fdc...))
+$ git p
+prune   pull    push    
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop ((4b22fdc...))
+$ git p
+prune   pull    push    
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop ((4b22fdc...))
+$ git push 
+fatal: You are not currently on a branch.
+To push the history leading to the current (detached HEAD)
+state now, use
+
+    git push origin HEAD:<name-of-remote-branch>
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop ((4b22fdc...))
+$ git switch main 
+Previous HEAD position was 4b22fdc Update DISCOUNT_RATE and add loyalty.py
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git branch -a
+  feature/loyalty
+* main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ g
+Display all 125 possibilities? (y or n)
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch remotes/origin/feature/seasonal
+warning: refname 'remotes/origin/feature/seasonal' is ambiguous.
+Switched to branch 'remotes/origin/feature/seasonal'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (remotes/origin/feature/seasonal)
+$ git merge main 
+Already up to date.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (remotes/origin/feature/seasonal)
+$ git push 
+fatal: The current branch remotes/origin/feature/seasonal has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin remotes/origin/feature/seasonal
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (remotes/origin/feature/seasonal)
+$ git switch main a
+fatal: only one reference expected
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (remotes/origin/feature/seasonal)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git branch -a
+  feature/loyalty
+* main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git status 
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   README.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git add README.md 
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git commit -m 's151 add name and stu-id'
+Committer identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <>) not allowed
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git merge
+Already up to date.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch -c feature/receipt
+Switched to a new branch 'feature/receipt'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git statuse
+git: 'statuse' is not a git command. See 'git --help'.
+
+The most similar command is
+        status
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git status
+On branch feature/receipt
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        receipt.py
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git add receipt.py 
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git co
+commit   config   
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git commit "s151 add receipt.py to project"
+error: pathspec 's151 add receipt.py to project' did not match any file(s) known to git
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git commit -m "s151 add receipt.py to project"
+Committer identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <>) not allowed
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ it config --global user.email "soheilgholinezhad2003@gmail.com"
+bash: it: command not found
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git config --global user.email "soheilgholinezhad2003@gmail.com"
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git config --global user.name "soheil"
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git commit -m "s151 add receipt.py to project"
+[feature/receipt 62e238f] s151 add receipt.py to project
+ Author: soheil <soheil.gholinezhad2003@gmail.com>
+ 2 files changed, 5 insertions(+), 2 deletions(-)
+ create mode 100644 receipt.py
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push 
+fatal: The current branch feature/receipt has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/receipt
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$     git push --set-upstream origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git config --global user.email "soheilgholinezhad200@gmail.com"
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$     git push --set-upstream origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git config --global user.email "349836385+soheilgholinezhad@users.noreply.github.com"
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$     git push --set-upstream origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push --set-upstream origin feature/receipt^C
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git remote -vv
+origin  https://github.com/soheilgholinezhad/exam-151.git (fetch)
+origin  https://github.com/soheilgholinezhad/exam-151.git (push)
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push --set-upstream origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git remote -vv
+origin  https://github.com/soheilgholinezhad/exam-151.git (fetch)
+origin  https://github.com/soheilgholinezhad/exam-151.git (push)
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push
+fatal: The current branch feature/receipt has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/receipt
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push origin 
+fatal: The current branch feature/receipt has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/receipt
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git config --global user.email "soheilgholinezha2003@gmail.com"
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push --set-upstream origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git status
+On branch feature/receipt
+nothing to commit, working tree clean
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git branch -a
+  feature/loyalty
+* feature/receipt
+  main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git push
+Everything up-to-date
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git pushgit push -u origin --all^C
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git push -u origin --all
+Enumerating objects: 14, done.
+Counting objects: 100% (12/12), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (8/8), done.
+Writing objects: 100% (8/8), 992 bytes | 992.00 KiB/s, done.
+Total 8 (delta 1), reused 3 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ * [new branch]      feature/loyalty -> feature/loyalty
+ * [new branch]      remotes/origin/feature/loyalty -> remotes/origin/feature/loyalty
+ * [new branch]      remotes/origin/feature/seasonal -> remotes/origin/feature/seasonal
+ * [new branch]      remotes/origin/main -> remotes/origin/main
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+branch 'main' set up to track 'origin/main'.
+branch 'feature/loyalty' set up to track 'origin/feature/loyalty'.
+branch 'remotes/origin/feature/loyalty' set up to track 'origin/remotes/origin/feature/loyalty'.
+branch 'remotes/origin/feature/seasonal' set up to track 'origin/remotes/origin/feature/seasonal'.
+branch 'remotes/origin/main' set up to track 'origin/remotes/origin/main'.
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ ^C
+
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git branch -a
+  feature/loyalty
+  feature/loyalty
+  feature/loyalty
+  feature/receipt
+* main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+  remotes/origin/remotes/origin/feature/loyalty
+  remotes/origin/remotes/origin/feature/seasonal
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch feature/receipt
+Switched to branch 'feature/receipt'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push 
+fatal: The current branch feature/receipt has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/receipt
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git push -u origin --all
+Enumerating objects: 14, done.
+Counting objects: 100% (12/12), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (8/8), done.
+Writing objects: 100% (8/8), 992 bytes | 992.00 KiB/s, done.
+Total 8 (delta 1), reused 3 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ * [new branch]      feature/loyalty -> feature/loyalty
+ * [new branch]      remotes/origin/feature/loyalty -> remotes/origin/feature/loyalty
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+branch 'main' set up to track 'origin/main'.
+branch 'remotes/origin/feature/seasonal' set up to track 'origin/remotes/origin/feature/seasonal'.
+branch 'remotes/origin/main' set up to track 'origin/remotes/origin/main'.
+branch 'feature/loyalty' set up to track 'origin/feature/loyalty'.
+branch 'remotes/origin/feature/loyalty' set up to track 'origin/remotes/origin/feature/loyalty'.
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git push feature/receipt
+fatal: 'feature/receipt' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch feature/receipt
+Switched to branch 'feature/receipt'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git p
+prune   pull    push    
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push 
+fatal: The current branch feature/receipt has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/receipt
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$  git push --set-upstream origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$  git push --set-upstream origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git branch -a
+  feature/loyalty
+  feature/loyalty
+  feature/receipt
+* main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+  remotes/origin/remotes/origin/feature/loyalty
+  remotes/origin/remotes/origin/feature/seasonal
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch feature/receipt
+Switched to branch 'feature/receipt'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git status 
+On branch feature/receipt
+nothing to commit, working tree clean
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$  git push --set-upstream origin feature/receipt^C
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push
+fatal: The current branch feature/receipt has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/receipt
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$     git push --set-upstream origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git status
+On branch feature/receipt
+nothing to commit, working tree clean
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push
+fatal: The current branch feature/receipt has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/receipt
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$  git push --set-upstream origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push -u origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git config --global user.email "349836385+soheilgholinezhad@users.noreply.github.com"
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push -u origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git config user.email "349836385+soheilgholinezhad@users.noreply.github.com"
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push -u origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: error: GH007: Your push would publish a private email address.
+remote: You can make your email public or disable this protection by visiting:
+remote: https://github.com/settings/emails
+To https://github.com/soheilgholinezhad/exam-151.git
+ ! [remote rejected] feature/receipt -> feature/receipt (push declined due to email privacy restrictions)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/exam-151.git'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git push -u origin feature/receipt
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 505 bytes | 505.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'feature/receipt' on GitHub by visiting:
+remote:      https://github.com/soheilgholinezhad/exam-151/pull/new/feature/receipt
+remote:
+To https://github.com/soheilgholinezhad/exam-151.git
+ * [new branch]      feature/receipt -> feature/receipt
+branch 'feature/receipt' set up to track 'origin/feature/receipt'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (feature/receipt)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git pull
+remote: Enumerating objects: 4, done.
+remote: Counting objects: 100% (4/4), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 2 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (2/2), 995 bytes | 110.00 KiB/s, done.
+From https://github.com/soheilgholinezhad/exam-151
+   0975d8e..92db877  main       -> origin/main
+Updating 0975d8e..92db877
+Fast-forward
+ config.py  | 2 +-
+ loyalty.py | 5 +++++
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+ create mode 100644 loyalty.py
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch -c fix/cart
+Switched to a new branch 'fix/cart'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (fix/cart)
+$ git status 
+On branch fix/cart
+nothing to commit, working tree clean
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (fix/cart)
+$ git status 
+On branch fix/cart
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   cart.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (fix/cart)
+$ git add cart.py 
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (fix/cart)
+$ git commit -m "s151 fix cart.py"
+[fix/cart 516727a] s151 fix cart.py
+ Author: soheil <soheil.gholinezhad2003@gmail.com>
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (fix/cart)
+$ git push 
+fatal: The current branch fix/cart has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin fix/cart
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (fix/cart)
+$ git push -u origin fix/cart 
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 387 bytes | 387.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+remote:
+remote: Create a pull request for 'fix/cart' on GitHub by visiting:
+remote:      https://github.com/soheilgholinezhad/exam-151/pull/new/fix/cart
+remote:
+To https://github.com/soheilgholinezhad/exam-151.git
+ * [new branch]      fix/cart -> fix/cart
+branch 'fix/cart' set up to track 'origin/fix/cart'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (fix/cart)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git pull 
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 895 bytes | 298.00 KiB/s, done.
+From https://github.com/soheilgholinezhad/exam-151
+   92db877..bb08ffb  main       -> origin/main
+Updating 92db877..bb08ffb
+Fast-forward
+ cart.py | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git push -u origin --all
+branch 'feature/loyalty' set up to track 'origin/feature/loyalty'.
+branch 'feature/receipt' set up to track 'origin/feature/receipt'.
+branch 'fix/cart' set up to track 'origin/fix/cart'.
+branch 'main' set up to track 'origin/main'.
+branch 'remotes/origin/feature/loyalty' set up to track 'origin/remotes/origin/feature/loyalty'.
+branch 'remotes/origin/feature/seasonal' set up to track 'origin/remotes/origin/feature/seasonal'.
+branch 'remotes/origin/main' set up to track 'origin/remotes/origin/main'.
+Everything up-to-date
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git branch -a
+  feature/loyalty
+  feature/receipt
+  fix/cart
+* main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/receipt
+  remotes/origin/feature/seasonal
+  remotes/origin/fix/cart
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch -c confli1
+Switched to a new branch 'confli1'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (confli1)
+$ git add cart.py 
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (confli1)
+$ git co
+commit   config   
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (confli1)
+$ git co
+commit   config   
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (confli1)
+$ git commit -m "s151 conflict1"
+[confli1 5d92db8] s151 conflict1
+ Author: soheil <soheil.gholinezhad2003@gmail.com>
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (confli1)
+$ git pu
+pull   push   
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (confli1)
+$ git push 
+fatal: The current branch confli1 has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin confli1
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (confli1)
+$     git push --set-upstream origin confli1
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 1.20 KiB | 1.20 MiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+remote:
+remote: Create a pull request for 'confli1' on GitHub by visiting:
+remote:      https://github.com/soheilgholinezhad/exam-151/pull/new/confli1
+remote:
+To https://github.com/soheilgholinezhad/exam-151.git
+ * [new branch]      confli1 -> confli1
+branch 'confli1' set up to track 'origin/confli1'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (confli1)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git pull
+remote: Enumerating objects: 7, done.
+remote: Counting objects: 100% (7/7), done.
+remote: Compressing objects: 100% (4/4), done.
+remote: Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (4/4), 1.89 KiB | 41.00 KiB/s, done.
+From https://github.com/soheilgholinezhad/exam-151
+   bb08ffb..cb52b97  main       -> origin/main
+Updating bb08ffb..cb52b97
+Fast-forward
+ README.md  | 4 ++--
+ cart.py    | 2 +-
+ receipt.py | 3 +++
+ 3 files changed, 6 insertions(+), 3 deletions(-)
+ create mode 100644 receipt.py
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch -c conflict2
+Switched to a new branch 'conflict2'
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (conflict2)
+$ git add cart.py 
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (conflict2)
+$ git co
+commit   config   
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (conflict2)
+$ git commit -m "conflict2"
+[conflict2 c6a9e50] conflict2
+ Author: soheil <soheil.gholinezhad2003@gmail.com>
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (conflict2)
+$ git push 
+fatal: The current branch conflict2 has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin conflict2
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (conflict2)
+$     git push --set-upstream origin conflict2
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 341 bytes | 341.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+remote:
+remote: Create a pull request for 'conflict2' on GitHub by visiting:
+remote:      https://github.com/soheilgholinezhad/exam-151/pull/new/conflict2
+remote:
+To https://github.com/soheilgholinezhad/exam-151.git
+ * [new branch]      conflict2 -> conflict2
+branch 'conflict2' set up to track 'origin/conflict2'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (conflict2)
+$
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (conflict2)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-2@SITE7-2 UCRT64 ~/Desktop/exam-shop (main)
+$ git pull
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 888 bytes | 148.00 KiB/s, done.
+From https://github.com/soheilgholinezhad/exam-151
+   cb52b97..20512bc  main       -> origin/main
+Updating cb52b97..20512bc
+Fast-forward
+ cart.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
